@@ -31,7 +31,7 @@ function DigitalClock() {
 
   return (
     <div className="flex flex-col justify-center items-center h-screen font-mono">
-      <p className="text-[1.5rem] sm:text-[2.5rem] md:text-[3.5rem] lg:text-[4.5rem] lg:text-[5.5rem] text-white-100 text-bold drop-shadow-[0_0_15px_rgba(255,255,255,0.95)]">
+      <p className="text-[1.5rem] sm:text-[2.5rem] md:text-[3.5rem] lg:text-[5.5rem] text-gray-400 text-bold drop-shadow-[0_0_15px_rgba(255,255,255,0.95)]">
         Digital Clock
       </p>
       <p className="text-[2rem] sm:text-[4rem] md:text-[6rem] lg:text-[8rem] xl:text-[10rem] text-white-100 text-extrabold drop-shadow-[0_0_3px_rgba(255,255,255,.75)]">
